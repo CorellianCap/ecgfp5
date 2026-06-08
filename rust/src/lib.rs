@@ -4,6 +4,7 @@ pub mod field;
 pub mod curve;
 pub mod scalar;
 pub mod multab;
+mod multab6;
 
 // A custom PRNG; not cryptographically secure, but good enough
 // for tests.
